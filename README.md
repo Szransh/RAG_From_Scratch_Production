@@ -1,160 +1,215 @@
-I understand. You want the **entire** content, including the installation commands, performance tables, and structured examples, inside a single Markdown code block without any external text or interruptions.
+# 🧠🚀 **Hybrid retrieval and verification-aware production RAG framework** ⚡
 
-```markdown
-# 🚀 Industrial Research-Grade RAG System
+<p align="center"><b>Hybrid Retrieval • Cross-Encoder Reranking • Verification-Aware Generation • Hallucination Risk Modeling</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/LangChain-Retrieval-121212?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/FAISS-Vector_Search-04A1E5?style=for-the-badge" alt="FAISS">
-  <img src="https://img.shields.io/badge/Groq-LLaMA3-f36e21?style=for-the-badge" alt="Groq">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
+Production-ready Retrieval-Augmented Generation pipeline built for scalable document QA, reliability experimentation, and real-world deployment.
 </p>
 
-### Hybrid Retrieval • Cross-Encoder Reranking • Confidence Scoring • Hallucination Detection • Streaming • Benchmarking
+---
 
-## Overview
-This repository contains a production-grade Retrieval-Augmented Generation (RAG) system designed for:
-* **Enterprise document question answering**
-* **Research experimentation and benchmarking**
-* **Hallucination-aware LLM pipelines**
-* **Hybrid search experimentation**
-* **Free-tier deployment using Groq LLaMA3**
+# 🧩 Tech Stack
 
-The system combines dense vector search (FAISS) and sparse keyword search (BM25), applies Reciprocal Rank Fusion (RRF), reranks using a cross-encoder, and performs verification + confidence scoring before returning results.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Framework-LangGraph-111111?style=for-the-badge">
+  <img src="https://img.shields.io/badge/LangChain-Retrieval-121212?style=for-the-badge&logo=chainlink&logoColor=white">
+  <img src="https://img.shields.io/badge/VectorStore-FAISS-F3722C?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Provider-Groq_|_OpenAI-7B2CBF?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Ollama-Local_LLM-black?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Pydantic-v2-E92063?style=for-the-badge">
+</p>
 
-## Architecture
+---
 
+# 📊 Project Status
 
-1. **User Query** → **Multi-Query Expansion**
-2. **Dense Retrieval (FAISS)** & **Sparse Retrieval (BM25)**
-3. **Reciprocal Rank Fusion (RRF)**
-4. **Cross-Encoder Reranking**
-5. **Grounded LLM Generation**
-6. **Verification + Faithfulness Scoring**
-7. **Confidence + Hallucination Risk Assessment**
-8. **Final Answer / Structured JSON**
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge">
+  <img src="https://img.shields.io/badge/License-MIT-8AC926?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Paper-arXiv:2401.15884-b31b1b?style=for-the-badge">
+</p>
 
-## Core Features
-### Hybrid Retrieval
-* **FAISS** dense semantic search
-* **BM25** sparse keyword search
-* **Reciprocal Rank Fusion (RRF)**
-* **Cross-encoder reranking**
-* **Multi-query expansion**
+---
 
-### Generation
-* **Groq LLaMA3** support (Free tier), **OpenAI**, and **Local LLM** via Ollama
-* **Streaming** responses and **Structured JSON** output
-* **Citation** formatting and **Abstention** mechanism
+# ⭐ Quick Links
 
-### Reliability & Safety
-* **Answer-level verification**
-* **Faithfulness scoring**
-* **Confidence scoring**
-* **Hallucination risk** estimation
-* **Similarity threshold** filtering
+<p align="center">
+<a href="#-overview">Overview</a> •
+<a href="#-production-architecture">Architecture</a> •
+<a href="#-core-features">Features</a> •
+<a href="#-installation">Install</a> •
+<a href="#-usage">Usage</a> •
+<a href="#-roadmap">Roadmap</a>
+</p>
 
-### Research Benchmarking
-* **Precision@k**, **Recall@k**, **MRR**, and **nDCG@k**
-* Synthetic QA dataset generation
+---
+
+## 📌 Overview
+
+This repository provides a **production-ready Retrieval-Augmented Generation (RAG) system** designed for:
+
+* Enterprise document question answering
+* High-reliability LLM pipelines
+* Hybrid retrieval experimentation
+* Low-latency deployment using Groq LLaMA3
+* Structured, verifiable AI outputs
+
+The architecture combines dense vector retrieval, sparse keyword search, reranking, and post-generation verification to reduce hallucinations and improve answer grounding.
+
+---
+
+## 🧱 Production Architecture
+
+```text id="fr1eat"
+User Query
+   ↓
+Multi-Query Expansion
+   ↓
+Dense Retrieval (FAISS) + Sparse Retrieval (BM25)
+   ↓
+Reciprocal Rank Fusion (RRF)
+   ↓
+Cross-Encoder Reranking
+   ↓
+Grounded LLM Generation
+   ↓
+Verification + Faithfulness Scoring
+   ↓
+Confidence + Hallucination Risk
+   ↓
+Structured Output (JSON)
+```
+
+---
+
+## ✨ Core Features
+
+### 🔎 Hybrid Retrieval
+
+* FAISS dense semantic search
+* BM25 keyword retrieval
+* Multi-query expansion
+* Reciprocal Rank Fusion (RRF)
+* Cross-encoder reranking
+
+### 🤖 Generation Layer
+
+* Groq LLaMA3 (free-tier friendly)
+* OpenAI API support
+* Local LLMs via Ollama
+* Streaming token output
+* Structured JSON responses
+
+### 🛡 Reliability & Safety
+
+* Answer verification pipeline
+* Faithfulness scoring
+* Confidence estimation
+* Hallucination risk modeling
+* Similarity threshold filtering
+
+### 📊 Evaluation & Benchmarking
+
+* Precision@k
+* Recall@k
+* MRR
+* nDCG@k
 * Latency tracking
 
-## Project Structure
-```text
-Rag_From_Scratch V2/
-│
-├── rag_system/
-│   ├── config/
-│   ├── ingestion/
-│   ├── chunking/
-│   ├── embeddings/
-│   ├── indexing/
-│   ├── retrieval/
-│   ├── reranking/
-│   ├── generation/
-│   ├── evaluation/
-│   └── main.py
-│
-├── data/
-├── storage/
-├── .env
-├── requirements.txt
-└── README.md
+---
 
+## 📂 Project Structure
+
+```text id="ucd99n"
+rag_system/
+│
+├── config/
+├── ingestion/
+├── chunking/
+├── embeddings/
+├── indexing/
+├── retrieval/
+├── reranking/
+├── generation/
+├── evaluation/
+└── main.py
+
+data/
+storage/
+.env
+requirements.txt
+README.md
 ```
+
+---
 
 ## 🛠 Installation
 
-### 1. Clone the Repository
+### 🚀 Clone Repository
 
-```bash
-git clone [https://github.com/yourusername/industrial-rag-system.git](https://github.com/yourusername/industrial-rag-system.git)
+```bash id="6o7k9w"
+git clone https://github.com/yourusername/industrial-rag-system.git
 cd industrial-rag-system
-
 ```
 
-### 2. Create Virtual Environment
+### 🐍 Create Virtual Environment
 
-```bash
+```bash id="bk7bzm"
 python3.11 -m venv venv
 source venv/bin/activate
 pip install --upgrade pip
-
 ```
 
-### 3. Install Dependencies
+### 📦 Install Dependencies
 
-```bash
+```bash id="xky68q"
 pip install -r requirements.txt
-
 ```
 
-## ⚙️ Environment Variables
+---
 
-Create a `.env` file in the project root:
+## 🔑 Environment Configuration
 
-```env
+```env id="ioa70n"
 GROQ_API_KEY=your_groq_api_key
 OPENAI_API_KEY=optional_key
-
 ```
 
-*Obtain a free Groq key at [console.groq.com*](https://console.groq.com)
+---
 
-## 📖 Usage
+## ▶ Usage
 
-### Adding Documents
+### 📂 Add Documents
 
-Place documents inside `data/`. Supported formats:
+Place files in `data/`.
 
-* **PDF, TXT, CSV, DOCX, XLSX, JSON**
+Supported formats:
 
-### Running the System
+* PDF
+* TXT
+* CSV
+* DOCX
+* XLSX
+* JSON
 
-```bash
+### ▶ Run Pipeline
+
+```bash id="pibux5"
 python -m rag_system.main
-
 ```
 
-### Streaming Mode
+### 🔄 Streaming Mode
 
-Streaming prints tokens in real time. Ensure in `main.py`:
-`STREAMING_MODE = True`
-
-### Structured JSON Output
-
-To receive structured output:
-
-```python
-response = generator.answer(query, structured=True)
-print(response)
-
+```id="xow16f"
+STREAMING_MODE = True
 ```
 
-**Example response:**
+---
 
-```json
+## 🧾 Structured Output Example
+
+```json id="9lz3o5"
 {
   "answer": "Refunds are allowed within 30 days. [DOC_1]",
   "citations": ["DOC_1"],
@@ -162,39 +217,45 @@ print(response)
   "hallucination_risk": 0.12,
   "verified": true
 }
-
 ```
 
-## 📊 Research Benchmarking
+---
 
-**Generate synthetic dataset:**
+## ⚙️ Production Design Notes
 
-```python
-from rag_system.evaluation.synthetic_qa import generate_synthetic_dataset
-
-```
-
-**Run benchmark:**
-
-```python
-from rag_system.evaluation.benchmark import ResearchBenchmark
-
-
-## 🏗 Production Design Notes
-
-* Incremental file hashing & Embedding cache
-* Persistent FAISS index
+* Incremental file hashing
+* Embedding caching
+* Persistent FAISS indexing
 * Unicode-safe hashing
 * Modular LLM switching
-* Environment validation using Pydantic v2
+* Pydantic v2 validation
 
-## 🗺 Future Enhancements
+---
 
-* [ ] FastAPI deployment & Dockerization
-* [ ] Async pipeline & GPU reranking
+## 📈 Roadmap
+
+* [ ] FastAPI deployment layer
+* [ ] Async retrieval pipeline
+* [ ] GPU reranking
 * [ ] Retrieval visualization dashboard
-* [ ] Continuous evaluation pipeline
+* [ ] Continuous evaluation loop
+* [ ] Dockerized production setup
+
+---
 
 ## ⚖ License
 
 Distributed under the **MIT License**.
+
+---
+
+## 📚 Citation (Suggested)
+
+```bibtex id="e6n23m"
+@software{production_rag_system,
+  title  = {Hybrid retrieval and verification-aware production RAG framework},
+  author = {Shreyansh Jain},
+  year   = {2026},
+  description = {Hybrid retrieval and verification-aware production RAG framework}
+}
+```
