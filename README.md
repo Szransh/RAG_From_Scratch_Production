@@ -12,7 +12,6 @@ Production-ready Retrieval-Augmented Generation pipeline built for scalable docu
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Framework-LangGraph-111111?style=for-the-badge">
   <img src="https://img.shields.io/badge/LangChain-Retrieval-121212?style=for-the-badge&logo=chainlink&logoColor=white">
   <img src="https://img.shields.io/badge/VectorStore-FAISS-F3722C?style=for-the-badge">
   <img src="https://img.shields.io/badge/Provider-Groq_|_OpenAI-7B2CBF?style=for-the-badge">
@@ -27,7 +26,6 @@ Production-ready Retrieval-Augmented Generation pipeline built for scalable docu
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge">
   <img src="https://img.shields.io/badge/License-MIT-8AC926?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Paper-arXiv:2401.15884-b31b1b?style=for-the-badge">
 </p>
 
 ---
