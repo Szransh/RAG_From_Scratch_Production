@@ -1,0 +1,67 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+*.env
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# Storage / Generated Artifacts
+# ==============================
+storage/
+*.index
+*.pkl
+*.faiss
+*.meta
+
+# ==============================
+# Embedding Cache
+# ==============================
+embedding_cache/
+cache/
+*.sqlite
+*.db
+
+# ==============================
+# Notebooks
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Evaluation Outputs
+# ==============================
+*.csv
+*.jsonl
+eval_results/
+
+# ==============================
+# HuggingFace / Model Cache (Optional)
+# ==============================
+.huggingface/
+.cache/
+fix_imports.py
